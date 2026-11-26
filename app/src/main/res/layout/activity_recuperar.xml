@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="RECUPERAR CLAVE"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:text="Verifica tu cuenta con la cédula y el correo registrados. Podrás definir una clave nueva aquí mismo." />
+
+        <EditText
+            android:id="@+id/txt_recuperar_cedula"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Cédula"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/txt_recuperar_correo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Correo registrado"
+            android:inputType="textEmailAddress" />
+
+        <EditText
+            android:id="@+id/txt_recuperar_clave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nueva clave (mínimo 6 caracteres)"
+            android:inputType="textPassword" />
+
+        <EditText
+            android:id="@+id/txt_recuperar_confirmar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Confirmar nueva clave"
+            android:inputType="textPassword" />
+
+        <Button
+            android:id="@+id/btn_actualizar_clave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Actualizar clave" />
+    </LinearLayout>
+</ScrollView>
